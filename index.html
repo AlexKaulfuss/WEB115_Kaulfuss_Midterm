@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amortization Calculator</title>
+</head>
+<body>
+    <input type ="number" id="amount" placeholder="Loan Amount">
+    <input type="number" id="rate" placeholder="Annual interest rate">
+    <input type="number" id="term" placeholder="Term in years">
+    <button onclick="calculate()">Calculate</button>
+
+    <table id="table">
+        <thead>
+            <tr>
+            <th>Month</th>
+            <th>Payment</th>
+            <th>Principal Paid</th>
+            <th>Interest Paid</th>
+            <th>Balance Remaining</th>
+            </tr>
+        </thead>
+        <tbody id="body"></tbody>
+    </table>
+<script src="amortizationCalculator.js"></script>
+</body>
+</html>
